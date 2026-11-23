@@ -2,11 +2,11 @@
 title: 이블 슬레이어 개인정보처리방침 / Evil Slayer Privacy Policy
 ---
 
-[English](#evil-slayer-privacy-policy)
+[English](#evil-slayer-privacy-policy) · [이전판 / Previous version (2026-11-22)](privacy-2026-11-22.html)
 
 # 이블 슬레이어 개인정보처리방침
 
-시행일: 2026-11-22
+시행일: 2026-11-30 (이전판 2026-11-22)
 운영자: parkjangwon (이하 "운영자")
 문의: parkjangwon1205@gmail.com
 
@@ -44,19 +44,25 @@ title: 이블 슬레이어 개인정보처리방침 / Evil Slayer Privacy Policy
 
 ## 5. 피드백 보내기
 
-설정 › 일반 › 피드백 보내기를 누르면 브라우저에서 Google 설문지가 열립니다. 설문지에는 문제 해결을 돕기 위해 다음 내용이 미리 채워져 있습니다.
+설정 › 일반 › 피드백 보내기를 누르면 게임 안에 제보 창이 열립니다. 이용자가 보내기를 눌렀을 때만 다음 내용이 운영자의 제보 서버로 전달됩니다.
 
-- 게임 버전, 기기 모델과 OS 버전, 화면 크기, 캐릭터 이름·직업·레벨, 사냥 중인 지역과 난이도
+- 이용자가 적은 글과 고른 종류
+- 게임 화면 1장 (제보 창에서 끌 수 있습니다)
+- 게임 버전, 기기 모델과 OS 버전, 화면 크기, 언어, 직업과 레벨, 사냥 중인 지역과 난이도
+- 진단 정보: 설정 몇 가지, 캐릭터·계정 요약(레벨·가방 칸 수 등), 게임 기록(로그)의 마지막 부분
+- 이 기기에서 처음 제보할 때 만든 무작위 번호. 서버에는 이 번호를 바꾼 값(해시)만 저장되며, 같은 기기에서 보낸 제보의 진행 상황을 보여 주고 너무 잦은 제보를 막는 데만 씁니다.
 
-이 내용은 이용자가 설문지를 직접 제출할 때만 운영자에게 전달됩니다. 제출 전에 지우거나 고칠 수 있습니다. 이용자가 적은 내용과 첨부한 스크린샷도 함께 전달됩니다.
+캐릭터 이름, Google 계정, 광고 ID는 보내지 않습니다.
 
-- 이용 목적: 버그 확인과 게임 개선
-- 보관 위치: 운영자의 Google 드라이브
+- 공개: 글, 종류, 게임 버전, 기기, 직업과 레벨, 지역, 게임 화면은 공식 디스코드 서버의 버그 제보 게시판에 공개 글로 올라갑니다. 진단 정보와 무작위 번호는 공개되지 않습니다.
+- 처리: 운영자는 제보를 분류하고 답하는 데 Anthropic의 Claude를 씁니다. 글과 진단 정보가 이 목적으로만 전달됩니다.
+- 이용 목적: 버그 확인과 게임 개선, 제보에 대한 답변
+- 보관 위치: Cloudflare(제보 서버), Discord(게시판 글)
 - 보관 기간: 처리가 끝난 뒤 1년. 그 전에도 요청하면 지웁니다.
 
 ## 6. 외부 링크
 
-게임 안의 설문지 같은 링크는 외부 서비스로 연결됩니다. 그 서비스의 개인정보 처리는 각 서비스의 방침을 따릅니다.
+게임 안의 공식 디스코드 같은 링크는 외부 서비스로 연결됩니다. 그 서비스의 개인정보 처리는 각 서비스의 방침을 따릅니다.
 
 ## 7. 아동
 
@@ -74,7 +80,7 @@ title: 이블 슬레이어 개인정보처리방침 / Evil Slayer Privacy Policy
 
 # Evil Slayer Privacy Policy
 
-Effective: 2026-11-22
+Effective: 2026-11-30 (previous version 2026-11-22)
 Developer: parkjangwon
 Contact: parkjangwon1205@gmail.com
 
@@ -110,17 +116,25 @@ The game currently sells nothing. If paid items are added later, payments will b
 
 ## 5. Sending feedback
 
-Settings › General › Send feedback opens a Google Form in your browser. To help with bug reports, the form is pre-filled with the game version, device model and OS version, screen size, character name, class and level, and the current zone and difficulty.
+Settings › General › Send feedback opens a report window inside the game. Only when you tap Send, the following goes to the developer's report server:
 
-This reaches the developer only if you submit the form, and you can edit or remove it before submitting. Anything you write and any screenshots you attach are sent too.
+- What you write and the type you pick
+- One screenshot of the game (you can turn it off in the report window)
+- Game version, device model and OS version, screen size, language, class and level, and the current zone and difficulty
+- Diagnostics: a few settings, a summary of your character and account (level, bag slots and the like), and the last lines of the game log
+- A random number made the first time this device sends a report. The server stores only a hash of it, used to show the status of reports from this device and to limit how often reports can be sent.
 
-- Purpose: finding bugs and improving the game
-- Stored in: the developer's Google Drive
+Your character name, Google account and advertising ID are not sent.
+
+- Public: your text, type, game version, device, class and level, zone and screenshot are posted publicly in the bug-report board of the official Discord server. Diagnostics and the random number are not public.
+- Processing: the developer uses Anthropic's Claude to sort and answer reports. Your text and diagnostics are sent to it for that purpose only.
+- Purpose: finding bugs, improving the game and answering reports
+- Stored in: Cloudflare (report server) and Discord (board posts)
 - Kept for: one year after the report is handled, or deleted sooner on request
 
 ## 6. External links
 
-Links in the game, such as the feedback form, lead to outside services that follow their own privacy policies.
+Links in the game, such as the official Discord, lead to outside services that follow their own privacy policies.
 
 ## 7. Children
 
