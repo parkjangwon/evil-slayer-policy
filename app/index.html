@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이블 슬레이어 · 방치형 핵앤슬래쉬</title>
+<meta name="description" content="혼자 즐기는 방치형 핵앤슬래쉬. 악마를 베고, 장비를 줍고, 더 깊이 내려간다.">
+<meta property="og:title" content="이블 슬레이어 · 방치형 핵앤슬래쉬">
+<meta property="og:description" content="악마를 베고, 장비를 줍고, 더 깊이 내려간다.">
+<meta property="og:image" content="https://parkjangwon.github.io/evil-slayer-policy/app/hero.jpg">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#f4efe8; --fg:#241f1b; --sub:#776c62; --line:#e0d6ca; --btn:#8e1f17; --btnfg:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141110; --fg:#ece4da; --sub:#a3978a; --line:#2e2925; --btn:#b0281d; --btnfg:#fff; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system, "Pretendard", "Noto Sans KR", sans-serif; }
+  main { max-width:480px; margin:0 auto; padding:36px 20px 48px; text-align:center; }
+  .icon { width:88px; height:88px; border-radius:22px; box-shadow:0 6px 20px rgba(0,0,0,.25); }
+  h1 { font-size:26px; margin:16px 0 4px; }
+  .tag { color:var(--sub); margin:0 0 24px; }
+  .hero { width:100%; border-radius:16px; display:block; margin:0 0 28px; }
+  .btn { display:block; padding:16px; border-radius:14px; background:var(--btn); color:var(--btnfg); text-decoration:none; font-weight:700; font-size:18px; }
+  .alt { display:inline-block; margin-top:14px; color:var(--sub); font-size:14px; }
+  ul { text-align:left; padding:0; list-style:none; margin:28px 0 0; border-top:1px solid var(--line); }
+  li { padding:12px 2px; border-bottom:1px solid var(--line); }
+  li b { display:block; } li span { color:var(--sub); font-size:14px; }
+  footer { margin-top:28px; font-size:13px; color:var(--sub); }
+  footer a { color:var(--sub); }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="이블 슬레이어 아이콘">
+  <h1>이블 슬레이어</h1>
+  <p class="tag">악마를 베고, 장비를 줍고, 더 깊이 내려간다</p>
+  <img class="hero" src="hero.jpg" alt="">
+  <a id="get" class="btn" href="https://play.google.com/store/apps/details?id=org.parkjw.apps.evilslayer">Google Play에서 받기</a>
+  <a class="alt" href="https://play.google.com/store/apps/details?id=org.parkjw.apps.evilslayer">버튼이 안 되면 웹으로 열기</a>
+  <ul>
+    <li><b>여덟 영웅</b><span>직업마다 스킬 27개, 빌드에 따라 전혀 다르게</span></li>
+    <li><b>줍는 맛</b><span>유니크 · 세트 · 룬워드 · 주얼 · 부적</span></li>
+    <li><b>방치해도 자란다</b><span>앱을 꺼 둬도 사냥은 계속된다</span></li>
+    <li><b>공정한 사냥</b><span>뽑기 없음 · 돈으로 사는 힘 없음</span></li>
+  </ul>
+  <footer>Android 전용 · <a href="../privacy.html">개인정보처리방침</a></footer>
+</main>
+<script>
+  // 안드로이드에서는 Play 스토어 앱으로 바로 연다 (인앱 브라우저 대응). 실패하면 웹 주소로 넘어간다.
+  if (/Android/i.test(navigator.userAgent)) {
+    var web = "https://play.google.com/store/apps/details?id=org.parkjw.apps.evilslayer";
+    document.getElementById("get").href =
+      "intent://details?id=org.parkjw.apps.evilslayer#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" + encodeURIComponent(web) + ";end";
+  }
+</script>
+</body>
+</html>
