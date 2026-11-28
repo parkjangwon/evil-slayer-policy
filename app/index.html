@@ -2,55 +2,222 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>이블 슬레이어 · 방치형 핵앤슬래쉬</title>
-<meta name="description" content="혼자 즐기는 방치형 핵앤슬래쉬. 악마를 베고, 장비를 줍고, 더 깊이 내려간다.">
-<meta property="og:title" content="이블 슬레이어 · 방치형 핵앤슬래쉬">
-<meta property="og:description" content="악마를 베고, 장비를 줍고, 더 깊이 내려간다.">
-<meta property="og:image" content="https://parkjangwon.github.io/evil-slayer-policy/app/hero.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0807">
+<title>이블 슬레이어 — 지옥문이 열렸다</title>
+<meta name="description" content="혼자 즐기는 다크 판타지 핵앤슬래쉬. 악마를 베고, 전리품을 줍고, 끝없는 심연으로 내려간다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="이블 슬레이어 — 지옥문이 열렸다">
+<meta property="og:description" content="악마를 베고, 전리품을 줍고, 끝없는 심연으로 내려간다.">
+<meta property="og:image" content="https://parkjangwon.github.io/evil-slayer-policy/app/og.jpg">
 <link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Serif+KR:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#f4efe8; --fg:#241f1b; --sub:#776c62; --line:#e0d6ca; --btn:#8e1f17; --btnfg:#fff; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#141110; --fg:#ece4da; --sub:#a3978a; --line:#2e2925; --btn:#b0281d; --btnfg:#fff; } }
+  :root {
+    --bg:#0b0807; --bg2:#120d0b; --ink:#e9dfd2; --dim:#a39484; --faint:#6e6157;
+    --blood:#a3160f; --ember:#e2552a; --gold:#c9a25c; --line:rgba(201,162,92,.22);
+    --serif:"Noto Serif KR", "Nanum Myeongjo", serif; --title:"Cinzel", "Noto Serif KR", serif;
+  }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system, "Pretendard", "Noto Sans KR", sans-serif; }
-  main { max-width:480px; margin:0 auto; padding:36px 20px 48px; text-align:center; }
-  .icon { width:88px; height:88px; border-radius:22px; box-shadow:0 6px 20px rgba(0,0,0,.25); }
-  h1 { font-size:26px; margin:16px 0 4px; }
-  .tag { color:var(--sub); margin:0 0 24px; }
-  .hero { width:100%; border-radius:16px; display:block; margin:0 0 28px; }
-  .btn { display:block; padding:16px; border-radius:14px; background:var(--btn); color:var(--btnfg); text-decoration:none; font-weight:700; font-size:18px; }
-  .alt { display:inline-block; margin-top:14px; color:var(--sub); font-size:14px; }
-  ul { text-align:left; padding:0; list-style:none; margin:28px 0 0; border-top:1px solid var(--line); }
-  li { padding:12px 2px; border-bottom:1px solid var(--line); }
-  li b { display:block; } li span { color:var(--sub); font-size:14px; }
-  footer { margin-top:28px; font-size:13px; color:var(--sub); }
-  footer a { color:var(--sub); }
+  html { background:var(--bg); }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.75 var(--serif); -webkit-font-smoothing:antialiased; word-break:keep-all; overflow-x:hidden; }
+  img { display:block; max-width:100%; }
+  a { color:inherit; }
+
+  /* ── 첫 화면 ── */
+  .hero { position:relative; min-height:100svh; display:flex; flex-direction:column; justify-content:flex-end; isolation:isolate; overflow:hidden; }
+  .hero .bg { position:absolute; inset:0; z-index:-2; background:#000 url(key.jpg) center 30%/cover no-repeat; animation:breathe 18s ease-in-out infinite alternate; }
+  .hero::before { content:""; position:absolute; inset:0; z-index:-1;
+    background:linear-gradient(180deg, rgba(11,8,7,.55) 0%, rgba(11,8,7,0) 30%, rgba(11,8,7,.15) 55%, rgba(11,8,7,.92) 82%, var(--bg) 100%); }
+  .embers { position:absolute; inset:0; z-index:-1; pointer-events:none; overflow:hidden; }
+  .embers i { position:absolute; bottom:-10px; width:3px; height:3px; border-radius:50%; background:#ff8a3d; box-shadow:0 0 6px 2px rgba(255,110,40,.7); opacity:0; animation:rise linear infinite; }
+  .logo { position:absolute; top:max(28px, env(safe-area-inset-top)); left:50%; transform:translateX(-50%); width:min(82vw, 520px); filter:drop-shadow(0 4px 24px rgba(160,20,10,.45)); }
+  .hero-copy { padding:0 24px 40px; max-width:560px; margin:0 auto; width:100%; text-align:center; }
+  .eyebrow { font:600 12px/1 var(--title); letter-spacing:.32em; color:var(--gold); text-transform:uppercase; margin:0 0 14px; }
+  .hero h1 { font-weight:900; font-size:clamp(30px, 8.4vw, 46px); line-height:1.25; margin:0 0 12px; letter-spacing:-.01em; text-shadow:0 2px 18px rgba(0,0,0,.8); }
+  .hero p.lead { color:#d4c6b6; margin:0 0 28px; font-size:16.5px; text-shadow:0 1px 10px rgba(0,0,0,.9); }
+
+  .cta { position:relative; display:flex; align-items:center; justify-content:center; gap:12px; padding:17px 22px; border-radius:4px; text-decoration:none;
+    background:linear-gradient(180deg, #b81d14 0%, #7c0f0a 100%); color:#fff4e8; font:700 18px/1 var(--serif); letter-spacing:.02em;
+    border:1px solid #e0623a; box-shadow:0 0 0 1px rgba(0,0,0,.6), 0 10px 40px rgba(170,25,12,.45), inset 0 1px 0 rgba(255,200,160,.35); }
+  .cta::after { content:""; position:absolute; inset:3px; border:1px solid rgba(255,190,140,.18); border-radius:2px; pointer-events:none; }
+  .cta svg { width:22px; height:22px; flex:none; }
+  .cta:active { transform:translateY(1px); filter:brightness(.92); }
+  .sub-cta { display:flex; justify-content:center; gap:14px; margin-top:14px; font-size:13px; color:var(--dim); }
+  .sub-cta a { color:var(--dim); }
+  .scroll { margin:28px auto 0; width:1px; height:42px; background:linear-gradient(var(--gold), transparent); opacity:.6; }
+
+  /* ── 공통 구획 ── */
+  section { padding:52px 24px; max-width:720px; margin:0 auto; }
+  .mark { display:flex; align-items:center; gap:14px; color:var(--gold); font:600 11px/1 var(--title); letter-spacing:.34em; text-transform:uppercase; margin-bottom:18px; }
+  .mark::before, .mark::after { content:""; flex:1; height:1px; background:linear-gradient(90deg, transparent, var(--line)); }
+  .mark::after { background:linear-gradient(90deg, var(--line), transparent); }
+  h2 { font-weight:900; font-size:clamp(26px, 7vw, 36px); line-height:1.3; text-align:center; margin:0 0 16px; }
+  .intro { text-align:center; color:var(--dim); margin:0 auto 32px; max-width:30em; }
+  .wide { max-width:none; padding-left:0; padding-right:0; }
+  .wide > .inner { max-width:720px; margin:0 auto; padding:0 24px; }
+  .art { position:relative; margin:0 0 6px; }
+  .art img { width:100%; height:auto; }
+  .art::after { content:""; position:absolute; inset:0; box-shadow:inset 0 0 80px 30px var(--bg); pointer-events:none; }
+
+  /* 스크린샷 */
+  .shots { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 24px 18px; scrollbar-width:none; }
+  .shots::-webkit-scrollbar { display:none; }
+  .shots figure { flex:0 0 86%; max-width:620px; margin:0; scroll-snap-align:center; }
+  .shots img { width:100%; aspect-ratio:16/9; object-fit:cover; border:1px solid var(--line); border-radius:3px; box-shadow:0 12px 40px rgba(0,0,0,.6); }
+  .shots figcaption { font-size:14px; color:var(--dim); padding:10px 2px 0; }
+  .shots figcaption b { color:var(--ink); font-weight:700; margin-right:8px; }
+  .hint { text-align:center; font-size:12px; color:var(--faint); letter-spacing:.1em; }
+
+  /* 영웅 */
+  .classes { display:grid; grid-template-columns:repeat(4, 1fr); gap:1px; background:var(--line); border:1px solid var(--line); margin-top:22px; }
+  .classes span { background:var(--bg); padding:13px 4px; text-align:center; font-size:15px; font-weight:700; }
+  .classes span small { display:block; font:600 9.5px/1.4 var(--title); letter-spacing:.14em; color:var(--faint); text-transform:uppercase; margin-top:2px; }
+
+  /* 전리품 */
+  .loot { list-style:none; margin:0; padding:0; border-top:1px solid var(--line); }
+  .loot li { display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:15px 4px; border-bottom:1px solid var(--line); }
+  .loot b { font-size:17px; white-space:nowrap; } .loot span { color:var(--dim); font-size:14px; text-align:right; }
+  .r-magic { color:#7f8cff; } .r-rare { color:#f0e060; } .r-set { color:#3ce05a; } .r-uniq { color:#c7a06a; } .r-rune { color:#ff9a3c; } .r-anc { color:#ff6a3a; }
+
+  /* 서약 */
+  .vows { display:grid; grid-template-columns:1fr; gap:10px; }
+  @media (min-width:560px) { .vows { grid-template-columns:1fr 1fr; } }
+  .vow { border:1px solid var(--line); padding:16px 18px; background:linear-gradient(180deg, rgba(163,22,15,.08), transparent); }
+  .vow b { display:block; font-size:17px; margin-bottom:6px; }
+  .vow span { color:var(--dim); font-size:14px; line-height:1.6; display:block; }
+
+  .final { text-align:center; padding-bottom:40px; }
+  .final h2 { margin-bottom:24px; }
+  footer { text-align:center; padding:28px 24px calc(40px + env(safe-area-inset-bottom)); color:var(--faint); font-size:12.5px; border-top:1px solid rgba(255,255,255,.05); }
+  footer a { color:var(--faint); }
+
+  .reveal { opacity:0; transform:translateY(24px); transition:opacity .9s ease, transform .9s ease; }
+  .reveal.on { opacity:1; transform:none; }
+  @keyframes breathe { from { transform:scale(1.02); } to { transform:scale(1.09); } }
+  @keyframes rise { 0% { transform:translate(0,0); opacity:0; } 10% { opacity:.9; } 100% { transform:translate(var(--dx), -105svh); opacity:0; } }
+  @media (prefers-reduced-motion: reduce) { .hero .bg, .embers i { animation:none; } .reveal { opacity:1; transform:none; transition:none; } }
+  @media (min-width:760px) { .shots figure { flex-basis:60%; } .hero .bg { background-position:center 25%; } }
 </style>
 </head>
 <body>
-<main>
-  <img class="icon" src="icon.png" alt="이블 슬레이어 아이콘">
-  <h1>이블 슬레이어</h1>
-  <p class="tag">악마를 베고, 장비를 줍고, 더 깊이 내려간다</p>
-  <img class="hero" src="hero.jpg" alt="">
-  <a id="get" class="btn" href="https://play.google.com/store/apps/details?id=org.parkjw.apps.evilslayer">Google Play에서 받기</a>
-  <a class="alt" href="https://play.google.com/store/apps/details?id=org.parkjw.apps.evilslayer">버튼이 안 되면 웹으로 열기</a>
-  <ul>
-    <li><b>여덟 영웅</b><span>직업마다 스킬 27개, 빌드에 따라 전혀 다르게</span></li>
-    <li><b>줍는 맛</b><span>유니크 · 세트 · 룬워드 · 주얼 · 부적</span></li>
-    <li><b>방치해도 자란다</b><span>앱을 꺼 둬도 사냥은 계속된다</span></li>
-    <li><b>공정한 사냥</b><span>뽑기 없음 · 돈으로 사는 힘 없음</span></li>
+
+<header class="hero">
+  <div class="bg" role="img" aria-label="지옥문 앞에 선 슬레이어"></div>
+  <div class="embers" aria-hidden="true"></div>
+  <img class="logo" src="logo.webp" alt="Evil Slayer">
+  <div class="hero-copy">
+    <p class="eyebrow">Dark Fantasy · Hack &amp; Slash</p>
+    <h1>지옥문이 열렸다</h1>
+    <p class="lead">성역은 무너졌다. 남은 것은 칼과 주문,<br>그리고 끝없이 밀려오는 악마뿐.</p>
+    <a id="get" class="cta" href="https://play.google.com/store/apps/details?id=org.parkjw.apps.evilslayer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.3c-.3.3-.4.7-.4 1.2v17c0 .5.1.9.4 1.2l9.5-9.7-9.5-9.7zm10.6 10.8 2.9 2.9-11.3 6.4 8.4-9.3zm0-2.2L6.4 1.6 17.7 8l-2.9 2.9zm4-2.2 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-3.1-2.9 3.1-2.8z"/></svg>
+      Google Play에서 받기
+    </a>
+    <div class="sub-cta"><span>무료 · Android</span><a href="https://play.google.com/store/apps/details?id=org.parkjw.apps.evilslayer">웹에서 열기</a></div>
+    <div class="scroll" aria-hidden="true"></div>
+  </div>
+</header>
+
+<section class="wide reveal">
+  <div class="inner">
+    <div class="mark">The Hunt</div>
+    <h2>칼끝에서 시작되는 사냥</h2>
+    <p class="intro">영웅은 스스로 싸운다. 너는 장비를 고르고, 스킬을 새기고, 어디까지 내려갈지 정한다.</p>
+  </div>
+  <div class="shots">
+    <figure><img src="shot_mage.jpg" alt="마법사의 원소 주문" loading="lazy"><figcaption><b>원소의 폭풍</b>화면을 덮는 불과 번개</figcaption></figure>
+    <figure><img src="shot_necro.jpg" alt="사령술사와 해골 군단" loading="lazy"><figcaption><b>죽은 자의 군단</b>해골과 망령을 거느린다</figcaption></figure>
+    <figure><img src="shot_gunner.jpg" alt="화약사의 포격" loading="lazy"><figcaption><b>화약과 포성</b>포탑과 대포로 전장을 지운다</figcaption></figure>
+    <figure><img src="shot_voodoo.jpg" alt="부두술사의 저주" loading="lazy"><figcaption><b>저주와 제물</b>정령을 부르고 피를 바친다</figcaption></figure>
+    <figure><img src="shot_inventory.jpg" alt="장비 화면" loading="lazy"><figcaption><b>너만의 빌드</b>한 칸 한 칸 직접 맞추는 장비</figcaption></figure>
+  </div>
+  <p class="hint">← 밀어서 더 보기 →</p>
+</section>
+
+<section class="wide reveal">
+  <div class="art"><img src="heroes.jpg" alt="여덟 영웅" loading="lazy"></div>
+  <div class="inner">
+    <div class="mark">Eight Heroes</div>
+    <h2>여덟 개의 길</h2>
+    <p class="intro">직업마다 세 갈래 스킬 트리, 스킬 27개.<br>같은 직업도 빌드에 따라 전혀 다르게 싸운다.</p>
+    <div class="classes">
+      <span>검투사<small>Gladiator</small></span><span>추적자<small>Stalker</small></span><span>마법사<small>Mage</small></span><span>화약사<small>Gunner</small></span>
+      <span>성기사<small>Paladin</small></span><span>사령술사<small>Necro</small></span><span>프리스트<small>Priest</small></span><span>부두술사<small>Voodoo</small></span>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="mark">Spoils</div>
+  <h2>피로 얻는 전리품</h2>
+  <p class="intro">좋은 장비는 사냥에서만 나온다. 돈으로 파는 장비는 없다.</p>
+  <ul class="loot">
+    <li><b class="r-magic">마법 · 희귀</b><span>무작위 옵션, 같은 장비는 없다</span></li>
+    <li><b class="r-uniq">유니크</b><span>200여 종, 저마다의 이름과 힘</span></li>
+    <li><b class="r-set">세트</b><span>30종, 모을수록 깨어나는 힘</span></li>
+    <li><b class="r-rune">룬 · 룬워드</b><span>룬 33종, 홈에 새기는 룬워드 178종</span></li>
+    <li><b class="r-anc">고대 · 태고 주얼</b><span>합치고 다듬어 끝까지 키운다</span></li>
   </ul>
-  <footer>Android 전용 · <a href="../privacy.html">개인정보처리방침</a></footer>
-</main>
+</section>
+
+<section class="wide reveal">
+  <div class="art"><img src="abyss.jpg" alt="심연 균열" loading="lazy"></div>
+  <div class="inner">
+    <div class="mark">The Abyss</div>
+    <h2>바닥은 없다</h2>
+    <p class="intro">다섯 액트, 보통 · 악몽 · 지옥.<br>그 아래에서 심연 균열이 열린다. 단계를 깰수록 더 깊어진다.<br>시련, 우버 보스, 공성전. 그리고 한 번 죽으면 끝인 하드코어.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="mark">Our Vow</div>
+  <h2>공정한 사냥</h2>
+  <div class="vows">
+    <div class="vow"><b>뽑기 없음</b><span>확률형 상품을 팔지 않는다</span></div>
+    <div class="vow"><b>돈으로 사는 힘 없음</b><span>드롭률도 장비도 팔지 않는다</span></div>
+    <div class="vow"><b>손을 놓아도</b><span>앱을 꺼 둔 동안에도 사냥은 이어진다</span></div>
+    <div class="vow"><b>혼자서, 어디서든</b><span>인터넷 없이 즐기는 싱글 플레이</span></div>
+  </div>
+</section>
+
+<section class="final reveal">
+  <div class="mark">Descend</div>
+  <h2>심연이 기다린다</h2>
+  <a id="get2" class="cta" href="https://play.google.com/store/apps/details?id=org.parkjw.apps.evilslayer">Google Play에서 받기</a>
+  <div class="sub-cta"><span>무료 · Android</span><a href="https://play.google.com/store/apps/details?id=org.parkjw.apps.evilslayer">웹에서 열기</a></div>
+</section>
+
+<footer>© 2026 Evil Slayer · <a href="../privacy.html">개인정보처리방침</a> · <a href="../terms.html">이용약관</a></footer>
+
 <script>
   // 안드로이드에서는 Play 스토어 앱으로 바로 연다 (인앱 브라우저 대응). 실패하면 웹 주소로 넘어간다.
   if (/Android/i.test(navigator.userAgent)) {
     var web = "https://play.google.com/store/apps/details?id=org.parkjw.apps.evilslayer";
-    document.getElementById("get").href =
-      "intent://details?id=org.parkjw.apps.evilslayer#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" + encodeURIComponent(web) + ";end";
+    var intent = "intent://details?id=org.parkjw.apps.evilslayer#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" + encodeURIComponent(web) + ";end";
+    document.getElementById("get").href = intent;
+    document.getElementById("get2").href = intent;
   }
+  // 불씨
+  (function () {
+    var box = document.querySelector(".embers");
+    for (var i = 0; i < 26; i++) {
+      var e = document.createElement("i");
+      e.style.left = (Math.random() * 100) + "%";
+      e.style.setProperty("--dx", ((Math.random() - .5) * 120) + "px");
+      e.style.animationDuration = (7 + Math.random() * 9) + "s";
+      e.style.animationDelay = (-Math.random() * 14) + "s";
+      var s = 1.5 + Math.random() * 2.5; e.style.width = e.style.height = s + "px";
+      box.appendChild(e);
+    }
+  })();
+  // 나타나기
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("on"); io.unobserve(x.target); } }); }, { threshold: .12 });
+    document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+  } else { document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("on"); }); }
 </script>
 </body>
 </html>
