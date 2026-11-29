@@ -2,11 +2,11 @@
 title: 이블 슬레이어 개인정보처리방침 / Evil Slayer Privacy Policy
 ---
 
-[English](#evil-slayer-privacy-policy) · [이전판 / Previous version (2026-11-22)](privacy-2026-11-22.html)
+[English](#evil-slayer-privacy-policy) · [이전판 / Previous version (2026-11-30)](privacy-2026-11-30.html) · [2026-11-22](privacy-2026-11-22.html)
 
 # 이블 슬레이어 개인정보처리방침
 
-시행일: 2026-11-30 (이전판 2026-11-22)
+시행일: 2026-12-06 (이전판 2026-11-30)
 운영자: parkjangwon (이하 "운영자")
 문의: parkjangwon1205@gmail.com
 
@@ -60,19 +60,36 @@ title: 이블 슬레이어 개인정보처리방침 / Evil Slayer Privacy Policy
 - 보관 위치: Cloudflare(제보 서버), Discord(게시판 글)
 - 보관 기간: 처리가 끝난 뒤 1년. 그 전에도 요청하면 지웁니다.
 
-## 6. 외부 링크
+## 6. 영웅 공유
+
+캐릭터 창 › 영웅 공유에서 [공유하기]나 [갱신]을 눌렀을 때만 다음 내용이 운영자의 서버로 전달됩니다.
+
+- 캐릭터 이름, 직업, 레벨, 최고 균열 단계, 파라곤 단계, 전투력, 수련장에서 잰 초당 피해
+- 입은 장비, 배운 스킬, 능력치, 데리고 다니는 사역마와 그 장비, 부적, 파라곤 배분
+- 게임 버전과 게임 언어
+- 5번과 같은 이 기기의 무작위 번호. 서버에는 해시만 저장되며, 같은 영웅의 공유를 갱신하고 너무 잦은 공유를 막는 데만 씁니다.
+
+가방·창고·골드, Google 계정, 광고 ID, 기기 정보는 보내지 않습니다.
+
+- 공개: 위 영웅 정보는 누구나 볼 수 있는 웹 페이지와 공식 디스코드 서버의 #영웅-자랑 게시판에 올라갑니다. 무작위 번호는 공개되지 않습니다.
+- 좋아요: 웹 페이지에서 좋아요를 누르면 같은 사람이 여러 번 누르지 못하게 IP 주소를 바꾼 값(해시)과 브라우저 쿠키를 저장합니다.
+- 이용 목적: 영웅 정보를 다른 이용자에게 보여 주기, 좋아요와 순위
+- 보관 위치: Cloudflare(서버·웹 페이지), Discord(게시판 글)
+- 보관 기간: 이용자가 [공유 지우기]를 누를 때까지. 누르면 웹 페이지와 게시판 글을 지웁니다.
+
+## 7. 외부 링크
 
 게임 안의 공식 디스코드 같은 링크는 외부 서비스로 연결됩니다. 그 서비스의 개인정보 처리는 각 서비스의 방침을 따릅니다.
 
-## 7. 아동
+## 8. 아동
 
 게임은 만 13세 미만 아동을 대상으로 하지 않습니다. 운영자는 아동의 정보를 알면서 모으지 않습니다.
 
-## 8. 이용자의 권리
+## 9. 이용자의 권리
 
 이용자는 피드백으로 보낸 정보를 열람, 정정, 삭제해 달라고 요청할 수 있습니다. 위 문의 주소로 연락하면 지체 없이 처리합니다. 기기와 Google 계정에 저장된 세이브는 이용자가 직접 지울 수 있습니다.
 
-## 9. 방침의 변경
+## 10. 방침의 변경
 
 이 방침이 바뀌면 시행 7일 전에 이 페이지와 게임 공지로 알립니다.
 
@@ -80,7 +97,7 @@ title: 이블 슬레이어 개인정보처리방침 / Evil Slayer Privacy Policy
 
 # Evil Slayer Privacy Policy
 
-Effective: 2026-11-30 (previous version 2026-11-22)
+Effective: 2026-12-06 (previous version 2026-11-30)
 Developer: parkjangwon
 Contact: parkjangwon1205@gmail.com
 
@@ -132,18 +149,35 @@ Your character name, Google account and advertising ID are not sent.
 - Stored in: Cloudflare (report server) and Discord (board posts)
 - Kept for: one year after the report is handled, or deleted sooner on request
 
-## 6. External links
+## 6. Share Hero
+
+Only when you tap [Share] or [Update] in Character › Share Hero, the following goes to the developer's server:
+
+- Character name, class, level, deepest rift tier, Paragon level, power and the damage per second measured at the training ground
+- Worn gear, learned skills, attributes, your active familiar and its gear, talismans and Paragon allocation
+- Game version and game language
+- The same random device number as in section 5. The server stores only a hash of it, used to update the same hero's share and to limit how often you can share.
+
+Your bag, stash, gold, Google account, advertising ID and device details are not sent.
+
+- Public: the hero information above appears on a public web page and in the #영웅-자랑 board of the official Discord server. The random number is not public.
+- Likes: when you like a hero on the web page, a hash of your IP address and a browser cookie are stored so the same person can't like it many times.
+- Purpose: showing heroes to other players, likes and rankings
+- Stored in: Cloudflare (server and web page) and Discord (board posts)
+- Kept until: you tap [Remove share], which deletes the web page and the board post.
+
+## 7. External links
 
 Links in the game, such as the official Discord, lead to outside services that follow their own privacy policies.
 
-## 7. Children
+## 8. Children
 
 The game is not directed at children under 13, and the developer does not knowingly collect their information.
 
-## 8. Your rights
+## 9. Your rights
 
 You can ask to see, correct or delete feedback you sent by writing to the contact address above. Saves on your device or in your Google account can be deleted by you at any time.
 
-## 9. Changes
+## 10. Changes
 
 Changes to this policy will be posted here and announced in the game at least 7 days before they take effect.
