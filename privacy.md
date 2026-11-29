@@ -77,19 +77,33 @@ title: 이블 슬레이어 개인정보처리방침 / Evil Slayer Privacy Policy
 - 보관 위치: Cloudflare(서버·웹 페이지), Discord(게시판 글)
 - 보관 기간: 이용자가 [공유 지우기]를 누를 때까지. 누르면 웹 페이지와 게시판 글을 지웁니다.
 
-## 7. 외부 링크
+## 7. 균열 순위
+
+균열 순위에 참가하면(기본 꺼짐) 새 최고 기록으로 균열을 깰 때마다 다음 내용이 운영자의 서버로 전달됩니다.
+
+- 캐릭터 이름, 직업, 레벨, 파라곤 단계, 하드코어 여부, 깬 균열 단계와 걸린 시간, 전투력, 영웅 공유 코드(공유했을 때만), 게임 버전
+- 5번과 같은 이 기기의 무작위 번호. 서버에는 해시만 저장되며, 같은 영웅의 기록을 갱신하고 너무 잦은 전송을 막는 데만 씁니다.
+
+Google 계정, 광고 ID, 기기 정보는 보내지 않습니다.
+
+- 공개: 위 기록은 게임 안 균열 순위에 다른 이용자에게 보입니다. 무작위 번호는 공개되지 않습니다.
+- 이용 목적: 시즌별 순위와 순위 보상
+- 보관 위치: Cloudflare(서버)
+- 보관 기간: 참가를 끌 때까지. 끄면 기록을 지웁니다.
+
+## 8. 외부 링크
 
 게임 안의 공식 디스코드 같은 링크는 외부 서비스로 연결됩니다. 그 서비스의 개인정보 처리는 각 서비스의 방침을 따릅니다.
 
-## 8. 아동
+## 9. 아동
 
 게임은 만 13세 미만 아동을 대상으로 하지 않습니다. 운영자는 아동의 정보를 알면서 모으지 않습니다.
 
-## 9. 이용자의 권리
+## 10. 이용자의 권리
 
 이용자는 피드백으로 보낸 정보를 열람, 정정, 삭제해 달라고 요청할 수 있습니다. 위 문의 주소로 연락하면 지체 없이 처리합니다. 기기와 Google 계정에 저장된 세이브는 이용자가 직접 지울 수 있습니다.
 
-## 10. 방침의 변경
+## 11. 방침의 변경
 
 이 방침이 바뀌면 시행 7일 전에 이 페이지와 게임 공지로 알립니다.
 
@@ -166,18 +180,32 @@ Your bag, stash, gold, Google account, advertising ID and device details are not
 - Stored in: Cloudflare (server and web page) and Discord (board posts)
 - Kept until: you tap [Remove share], which deletes the web page and the board post.
 
-## 7. External links
+## 7. Rift ranking
+
+If you join the rift ranking (off by default), each time you clear a rift with a new best record the following goes to the developer's server:
+
+- Character name, class, level, Paragon level, hardcore or not, the rift tier cleared and the time it took, power, your Share Hero code (only if you shared), game version
+- The same random device number as in section 5. The server stores only a hash of it, used to update the same hero's record and to limit how often records are sent.
+
+Your Google account, advertising ID and device details are not sent.
+
+- Public: the record is shown to other players in the in-game rift ranking. The random number is not public.
+- Purpose: seasonal rankings and ranking rewards
+- Stored in: Cloudflare (server)
+- Kept until: you turn ranking off, which deletes your records.
+
+## 8. External links
 
 Links in the game, such as the official Discord, lead to outside services that follow their own privacy policies.
 
-## 8. Children
+## 9. Children
 
 The game is not directed at children under 13, and the developer does not knowingly collect their information.
 
-## 9. Your rights
+## 10. Your rights
 
 You can ask to see, correct or delete feedback you sent by writing to the contact address above. Saves on your device or in your Google account can be deleted by you at any time.
 
-## 10. Changes
+## 11. Changes
 
 Changes to this policy will be posted here and announced in the game at least 7 days before they take effect.
