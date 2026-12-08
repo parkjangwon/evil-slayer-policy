@@ -2,19 +2,19 @@
 title: 이블 슬레이어 개인정보처리방침 / Evil Slayer Privacy Policy
 ---
 
-[English](#evil-slayer-privacy-policy) · [이전판 / Previous version (2026-11-30)](privacy-2026-11-30.html) · [2026-11-22](privacy-2026-11-22.html)
+[English](#evil-slayer-privacy-policy) · [이전판 / Previous version (2026-12-06)](privacy-2026-12-06.html) · [2026-11-30](privacy-2026-11-30.html) · [2026-11-22](privacy-2026-11-22.html)
 
 # 이블 슬레이어 개인정보처리방침
 
-시행일: 2026-12-06 (이전판 2026-11-30)
+시행일: 2026-12-15 (이전판 2026-12-06)
 운영자: parkjangwon (이하 "운영자")
 문의: parkjangwon1205@gmail.com
 
-이블 슬레이어(Evil Slayer, 이하 "게임")는 운영자가 따로 회원 가입을 받지 않는 싱글 플레이 게임입니다. 운영자는 게임 서버를 두지 않습니다. 이 방침은 게임을 하면서 어떤 정보가 어디로 가는지 설명합니다.
+이블 슬레이어(Evil Slayer, 이하 "게임")는 운영자가 따로 회원 가입을 받지 않는 싱글 플레이 게임입니다. 운영자는 회원 계정 서버를 두지 않지만, 아래에 적은 기능을 위해 Cloudflare에 운영자의 서버를 둡니다. 이 방침은 게임을 하면서 어떤 정보가 어디로 가는지 설명합니다.
 
 ## 1. 기기에 저장되는 정보
 
-캐릭터, 아이템, 진행 상황, 설정은 이용자의 기기에 저장됩니다. 운영자는 이 정보를 받거나 볼 수 없습니다.
+캐릭터, 아이템, 진행 상황, 설정은 이용자의 기기에 저장됩니다. 이 세이브의 사본 1벌이 8번의 세이브 백업으로 운영자의 서버에도 올라갑니다.
 
 - 앱을 지우면 기기 안의 세이브도 함께 지워집니다.
 - 알림(예: 자리 비움 보상 알림)은 기기 안에서만 예약되며 외부로 정보를 보내지 않습니다.
@@ -91,19 +91,67 @@ Google 계정, 광고 ID, 기기 정보는 보내지 않습니다.
 - 보관 위치: Cloudflare(서버)
 - 보관 기간: 참가를 끌 때까지. 끄면 기록을 지웁니다.
 
-## 8. 외부 링크
+## 8. 세이브 백업
+
+업데이트 중 기기 세이브와 Google 클라우드 세이브가 서로 어긋나 진행 상황이 사라진 일이 있었습니다. 이를 막기 위해 게임은 30분마다, 그리고 앱을 내릴 때 세이브 사본을 운영자의 서버에 자동으로 올립니다. 기기와 Google 계정의 세이브가 모두 틀어져도 이 사본으로 되찾을 수 있습니다.
+
+- 전달되는 정보: 세이브 전체(캐릭터, 아이템, 진행 상황, 설정)를 압축한 것, 캐릭터 이름·직업·레벨·최고 균열 단계 요약, 게임 버전, 복구 코드를 바꾼 값(해시)
+- 복구 코드: 기기와 세이브 안에 있는 무작위 번호입니다. 서버에는 해시만 저장되며, 게임 안에서 사본을 불러오려면 이 코드가 있어야 합니다. 다른 이용자는 사본을 볼 수 없습니다.
+- 운영자의 열람: 사본은 암호화되어 있지 않아, 운영자는 사본을 열어 볼 수 있습니다. 운영자는 세이브 문제 제보를 확인하거나 복구를 도울 때, 그리고 게임 개선을 위한 전체 합계(예: 기능을 쓴 횟수)를 낼 때만 사본을 봅니다.
+- 너무 잦은 전송을 막기 위해 IP 주소를 바꾼 값(해시)을 하루 동안 씁니다.
+- Google 계정, 광고 ID, 기기 정보는 보내지 않습니다.
+- 공개: 공개하지 않습니다.
+- 보관 위치: Cloudflare(서버)
+- 보관 기간: 복구 코드마다 1벌만 두며, 새 세이브가 올라오면 바꿉니다. 지워 달라고 요청하면 지웁니다(설정의 세이브 백업 화면에 나오는 복구 코드를 알려 주세요).
+
+## 9. 이블 배틀
+
+이블 배틀에 사역마를 내보낼 때만 다음 내용이 운영자의 서버로 전달됩니다.
+
+- 캐릭터 이름, 내보낸 사역마와 결속 단계, 장비 점수, 전투 성향, 사역마의 장비와 능력치
+- 5번과 같은 이 기기의 무작위 번호. 서버에는 해시만 저장되며, 같은 참가를 바꾸고 너무 잦은 전송을 막는 데만 씁니다. 같은 목적으로 IP 주소를 바꾼 값(해시)도 씁니다.
+
+Google 계정, 광고 ID, 기기 정보는 보내지 않습니다.
+
+- 공개: 캐릭터 이름, 사역마, 점수와 순위, 사역마의 장비는 게임 안 이블 배틀 순위에서 다른 이용자에게 보입니다.
+- 이용 목적: 매일 벌어지는 전투와 순위, 보상
+- 보관 위치: Cloudflare(서버)
+- 보관 기간: 전투 기록은 40회차, 사역마 장비는 15회차가 지나면 지웁니다.
+
+## 10. 친구 초대
+
+초대 코드를 만들거나 입력할 때 다음 내용이 운영자의 서버로 전달됩니다.
+
+- 초대 코드, 5번과 같은 이 기기의 무작위 번호(해시만 저장), IP 주소를 바꾼 값(해시)
+- 이용 목적: 초대 보상 지급, 자기 코드 입력과 부정 사용 막기
+- 공개: 공개하지 않습니다.
+- 보관 위치: Cloudflare(서버)
+- 보관 기간: 초대 기능을 운영하는 동안. 요청하면 지웁니다.
+
+## 11. 장비 자랑
+
+장비 창에서 자랑하기를 눌렀을 때만 다음 내용이 운영자의 서버로 전달됩니다.
+
+- 게임이 그린 장비 카드 그림, 장비 이름, 캐릭터 이름·직업·레벨, 게임 언어
+- 5번과 같은 이 기기의 무작위 번호(해시만 저장), IP 주소를 바꾼 값(해시). 너무 잦은 전송을 막는 데만 씁니다.
+- 처리: 올리기 전에 그림이 게임 장비 카드인지 Anthropic의 Claude가 한 번 확인합니다.
+- 공개: 그림과 위 정보는 공식 디스코드 서버의 #아이템-자랑 채널에 공개 글로 올라갑니다.
+- 보관 위치: Cloudflare(서버), Discord(채널 글)
+- 보관 기간: 지워 달라고 요청할 때까지
+
+## 12. 외부 링크
 
 게임 안의 공식 디스코드 같은 링크는 외부 서비스로 연결됩니다. 그 서비스의 개인정보 처리는 각 서비스의 방침을 따릅니다.
 
-## 9. 아동
+## 13. 아동
 
 게임은 만 13세 미만 아동을 대상으로 하지 않습니다. 운영자는 아동의 정보를 알면서 모으지 않습니다.
 
-## 10. 이용자의 권리
+## 14. 이용자의 권리
 
-이용자는 피드백으로 보낸 정보를 열람, 정정, 삭제해 달라고 요청할 수 있습니다. 위 문의 주소로 연락하면 지체 없이 처리합니다. 기기와 Google 계정에 저장된 세이브는 이용자가 직접 지울 수 있습니다.
+이용자는 피드백으로 보낸 정보, 서버의 세이브 백업, 이블 배틀·초대·장비 자랑 기록을 열람, 정정, 삭제해 달라고 요청할 수 있습니다. 위 문의 주소로 연락하면 지체 없이 처리합니다. 기기와 Google 계정에 저장된 세이브는 이용자가 직접 지울 수 있습니다.
 
-## 11. 방침의 변경
+## 15. 방침의 변경
 
 이 방침이 바뀌면 시행 7일 전에 이 페이지와 게임 공지로 알립니다.
 
@@ -111,15 +159,15 @@ Google 계정, 광고 ID, 기기 정보는 보내지 않습니다.
 
 # Evil Slayer Privacy Policy
 
-Effective: 2026-12-06 (previous version 2026-11-30)
+Effective: 2026-12-15 (previous version 2026-12-06)
 Developer: parkjangwon
 Contact: parkjangwon1205@gmail.com
 
-Evil Slayer ("the game") is a single-player game. The developer runs no game server and has no account system of its own. This policy explains what information goes where.
+Evil Slayer ("the game") is a single-player game. The developer has no account system of its own, but runs a server on Cloudflare for the features listed below. This policy explains what information goes where.
 
 ## 1. Data kept on your device
 
-Characters, items, progress and settings are stored on your device. The developer cannot receive or see them.
+Characters, items, progress and settings are stored on your device. One copy of this save is also uploaded to the developer's server by the save backup in section 8.
 
 - Uninstalling the app deletes this data from the device.
 - Notifications (for example, idle reward reminders) are scheduled on the device and send nothing out.
@@ -194,18 +242,66 @@ Your Google account, advertising ID and device details are not sent.
 - Stored in: Cloudflare (server)
 - Kept until: you turn ranking off, which deletes your records.
 
-## 8. External links
+## 8. Save backup
+
+During an update, device saves and Google cloud saves once fell out of step and some players lost progress. To guard against this, the game automatically uploads a copy of your save to the developer's server every 30 minutes and when the app goes to the background. If both the device save and the Google save go wrong, the copy can bring your progress back.
+
+- What is sent: the whole save (characters, items, progress, settings), compressed; a summary of character names, classes, levels and best rift tiers; the game version; a hash of your recovery code
+- Recovery code: a random number kept on your device and inside your save. The server stores only its hash, and the code is needed to load the copy in the game. Other players cannot see the copy.
+- Developer access: the copy is not encrypted, so the developer can open it. The developer looks at copies only to check save problem reports, to help with recovery, and to produce overall totals for improving the game (for example, how many times a feature was used).
+- A hash of your IP address is used for one day to limit how often saves are sent.
+- Your Google account, advertising ID and device details are not sent.
+- Public: no.
+- Stored in: Cloudflare (server)
+- Kept: one copy per recovery code, replaced when a newer save arrives. Deleted on request (send the recovery code shown under Settings › Save backups).
+
+## 9. Evil Battle
+
+Only when you send a familiar into Evil Battle, the following goes to the developer's server:
+
+- Character name, the familiar and its bond level, gear score, battle stance, the familiar's gear and stats
+- The same random device number as in section 5. The server stores only a hash of it, used to update your entry and to limit how often entries are sent. A hash of your IP address is used for the same purpose.
+
+Your Google account, advertising ID and device details are not sent.
+
+- Public: character name, familiar, points and rank, and the familiar's gear are shown to other players in the in-game Evil Battle ranking.
+- Purpose: the daily battle, rankings and rewards
+- Stored in: Cloudflare (server)
+- Kept: battle records are deleted after 40 rounds, familiar gear after 15 rounds.
+
+## 10. Friend invites
+
+When you create or enter an invite code, the following goes to the developer's server:
+
+- The invite code, the same random device number as in section 5 (stored only as a hash), a hash of your IP address
+- Purpose: giving invite rewards and stopping self-invites and abuse
+- Public: no.
+- Stored in: Cloudflare (server)
+- Kept: while the invite feature runs. Deleted on request.
+
+## 11. Item brag
+
+Only when you tap Brag on an item, the following goes to the developer's server:
+
+- The item card picture drawn by the game, the item name, character name, class and level, game language
+- The same random device number as in section 5 (stored only as a hash) and a hash of your IP address, used only to limit how often you can post
+- Processing: before posting, Anthropic's Claude checks once that the picture is a game item card.
+- Public: the picture and the details above are posted publicly in the #아이템-자랑 (item brag) channel of the official Discord server.
+- Stored in: Cloudflare (server) and Discord (channel post)
+- Kept: until you ask for deletion
+
+## 12. External links
 
 Links in the game, such as the official Discord, lead to outside services that follow their own privacy policies.
 
-## 9. Children
+## 13. Children
 
 The game is not directed at children under 13, and the developer does not knowingly collect their information.
 
-## 10. Your rights
+## 14. Your rights
 
-You can ask to see, correct or delete feedback you sent by writing to the contact address above. Saves on your device or in your Google account can be deleted by you at any time.
+You can ask to see, correct or delete feedback you sent, your server save backup, and your Evil Battle, invite and item brag records by writing to the contact address above. Saves on your device or in your Google account can be deleted by you at any time.
 
-## 11. Changes
+## 15. Changes
 
 Changes to this policy will be posted here and announced in the game at least 7 days before they take effect.
